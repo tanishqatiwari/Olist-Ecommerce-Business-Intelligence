@@ -48,3 +48,19 @@ This project uses the publicly available Olist Brazilian E-Commerce dataset, con
 
 ## Outcome
 Developed an interactive, five-page Power BI dashboard using data modelling, DAX measures and visual analytics to explore business performance and support data-driven decision-making.
+## Dashboard Preview
+
+### 1. Business Overview
+![Business Overview](Screenshots/Business_Overview.png)
+
+### 2. Geographic & Product Analysis
+![Geographic & Product Analysis](Screenshots/Geographic_Product_Analysis.png)
+
+### 3. Product Performance
+![Product Performance](Screenshots/Product_Performance.png)
+
+### 4. Customer & Payment Insights
+![Customer & Payment Insights](Screenshots/Customer_Payment_Insights.png)
+
+### 5. Delivery Performance
+![Delivery Performance](Screenshots/Delivery_Performance.png)
