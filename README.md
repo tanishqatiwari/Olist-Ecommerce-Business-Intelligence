@@ -74,7 +74,7 @@ Using the Olist Brazilian E-Commerce dataset, I integrated multiple datasets, de
 
 The dataset contains anonymised Brazilian e-commerce transactions, including orders, customers, products, payments, reviews and sellers.
 
-Source: Kaggle – Olist Brazilian E-Commerce Public Dataset.
+**Source:** [Olist Brazilian E-Commerce Public Dataset – Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
 ## Repository Structure
 
